@@ -1,17 +1,24 @@
-first_name = input("Enter your first name: ").strip()
-last_name = input("Enter your surname: ").strip()
-section = input("Enter your section: ").strip()
-event_title = input("Enter the event title: ").strip()
-year = input("Enter the year: ")
-month = input("Enter the month (in number): ")
-day = input("Enter the day (in number): ")
+print("Student Event Registration Summary")
+first_name = input("Enter your first name: ")
+last_name = input("Enter your surname: ")
 name = f"{first_name} {last_name}"
-print("\nStudent Event Registration Summary\n")
+section = input("Enter your section: ")
+
+from datetime import datetime
+event_title = input("Enter the event title: ")
+year = int(input("Enter the year: "))
+month = int(input("Enter the month (in number): "))
+day = int(input("Enter the day (in number): "))
+
 print("Name:", name.title())
 print("Name Code:", name.upper())
 print("Section:", section.upper())
-print("Event:", event_title.title())
-print("Event Date:", f"{month}/{day}/{year}")
+
+print(event_title.upper())
+event_date = datetime(year, month, day)
+print(event_date.strftime("%B %d, %Y"))
+
 print("Language Used: Python")
 print("String Feature Used: strip(), title(), upper()")
+print("Date/Time Feature Used: datetime")
 print("\nRegistration record created successfully.")
