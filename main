@@ -1,1 +1,15 @@
-
+first_name = input("Enter your first name: ")
+last_name = input("Enter your surname: ")
+section = input("Enter your section: ")
+event_title = input("Enter the event title: ")
+year = input("Enter the year: ")
+month = input("Enter the month (in number): ")
+day = input("Enter the day (in number): ")
+name = f"{first_name} {last_name}"
+print("\nStudent Event Registration Summary\n")
+print("Name:", name)
+print("Section:", section)
+print("Event:", event_title)
+print("Event Date:", f"{month}/{day}/{year}")
+print("Language Used: Python")
+print("\nRegistration record created successfully.")
